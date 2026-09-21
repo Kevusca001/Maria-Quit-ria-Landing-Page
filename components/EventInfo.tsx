@@ -13,49 +13,36 @@ type Show = {
 
 export default function EventInfo() {
   const shows: Show[] = [
-    {
-  location: 'Sessão Imersiva - Juiz de Fora',
-  date: '05/09/2026',
-  time: '20:00',
-  status: 'Disponível',
-},
-{
-  location: 'Teatro Miguel Falabella - Norte Shopping',
-  date: '11/09/2026',
-  time: '21:00',
-  status: 'Disponível',
-},
-{
-  location: 'São Paulo - Bela Vista',
-  date: '12/09/2026',
-  time: '20:00',
-  status: 'Disponível',
-},
-{
-  location: 'Curitiba',
-  date: '03/10/2026',
-  time: '19:00',
-  status: 'Disponível',
-},
-{
-  location: 'Niterói',
-  date: '17/10/2026',
-  time: '20:00',
-  status: 'Disponível',
-},
-{
-  location: 'Nova Iguaçu',
-  date: '28/11/2026',
-  time: '19:30',
-  status: 'Disponível',
-},
-    // Datas sem mês definido ficam em uma aba separada
-    {
-      location: 'CONFIRMADOS: Niterói e Nova Iguaçu',
-      date: 'A Confirmar',
-      time: 'A Confirmar',
-      status: 'Disponível em breve',
-    },
+  {
+    location: 'Niterói',
+    date: '17/10/2026',
+    time: '20:00',
+    status: 'Disponível',
+  },
+  {
+    location: 'Sessão Imersiva - Vargem Pequena',
+    date: '31/10/2026',
+    time: '20:00',
+    status: 'Disponível',
+  },
+  {
+    location: 'Teatro Dercy Gonçalves - Grajaú',
+    date: '07/11/2026',
+    time: '20:00',
+    status: 'Disponível',
+  },
+  {
+    location: 'Belo Horizonte',
+    date: '15/11/2026',
+    time: '20:00',
+    status: 'Disponível',
+  },
+  {
+    location: 'Nova Iguaçu',
+    date: '28/11/2026',
+    time: '19:30',
+    status: 'Disponível',
+  },
   ];
 
   function getMonthKey(date: string) {
