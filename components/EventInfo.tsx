@@ -13,33 +13,21 @@ type Show = {
 
 export default function EventInfo() {
   const shows: Show[] = [
-  {
-    location: 'Niterói',
-    date: '17/10/2026',
-    time: '20:00',
-    status: 'Disponível',
-  },
-  {
-    location: 'Sessão Imersiva - Vargem Pequena',
-    date: '31/10/2026',
-    time: '20:00',
-    status: 'Disponível',
-  },
-  {
-    location: 'Teatro Dercy Gonçalves - Grajaú',
-    date: '07/11/2026',
-    time: '20:00',
-    status: 'Disponível',
-  },
-  {
-    location: 'Belo Horizonte',
-    date: '15/11/2026',
-    time: '20:00',
-    status: 'Disponível',
-  },
-  {
+ {
     location: 'Nova Iguaçu',
     date: '28/11/2026',
+    time: '19:30',
+    status: 'Disponível',
+  },
+  {
+    location: 'Sessão Imersiva - GEMAG',
+    date: '12/12/2026',
+    time: '20:15',
+    status: 'Disponível',
+  },
+  {
+    location: 'Sessão Imersiva - GEMAG',
+    date: '13/12/2026',
     time: '19:30',
     status: 'Disponível',
   },
